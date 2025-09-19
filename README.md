@@ -1,0 +1,4 @@
+This project is a tiny student roster with a menu to add a student, update a GPA, print all students, and compute the average GPA. 
+Submit two files: starter_main.cpp (left as given with TODOs) and solution.cpp (the working program). 
+The solution uses heap C-strings for names (pointers), updates GPAs via a double*, prints with printStudent(const char*, const double&), computes the average with static_cast<double>(size), throws in addStudent when full (menu prints “List full”), prints “No students” when averaging an empty list, and frees each allocated name on exit. 
+For portability on macOS, it replaces VLAs with std::vector<char*> and std::vector<double> and passes raw storage via .data().
